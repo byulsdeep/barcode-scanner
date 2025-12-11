@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  },
+  "scripts": {
+    "predeploy": "npm run build || echo 'no build step, skipping'",
+    "deploy": "gh-pages -d ." 
+  }
+}
